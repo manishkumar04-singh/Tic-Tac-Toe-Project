@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+        <title>Tic Tac Toe</title>
+        <link rel="stylesheet" href="style.css">
+        <link href="./favicon.ico" rel="icon" type="image/x-icon">
+        <script src="./app.js" defer></script>
+    </head>
+    <body>
+        <header>
+            <h1>Play Tic, Tac,Toe</h1>
+            <p>Made With ❤️ by [Manish Kumar Singh]</p>
+        </header>
+        <main>
+            <section class="game-configuration">
+                <ul>
+                    <li id="li1">
+                        <h2>Player 1</h2>
+                        <h3>PLAYER NAME</h3>
+                        <p>x</p>
+                        <a href="#side-drawer">Edit</a>
+                    </li>
+                    <li id="li2">
+                        <h2>Player 2</h2>
+                        <h3>PLAYER NAME</h3>
+                        <p>O</p>
+                        <a href="#side-drawer1">Edit</a>
+                    </li>
+                    
+                </ul>
+                <aside id="side-drawer">
+                    <h2>Choose Your Name</h2>
+                    <p>Player Name</p>
+                    <input type="text" required id="PlayerName" minlength="1" maxlength="10">
+                    <span></span>
+                    <div>
+                        <a href="#">Cancel</a>
+                        <a href="#" id="a1">Confirm</a>
+                    </div>
+                        
+                </aside>
+                <aside id="side-drawer1">
+                    <h2>Choose Your Name</h2>
+                    <p>Player Name</p>
+                    <input type="text" required id="PlayerName" minlength="1" maxlength="10">
+                    <span></span>
+                    <div>
+                        <a href="#">Cancel</a>
+                        <a href="#" id="a2">Confirm</a>
+                    </div>
+                </aside>
+            </section>
+            <section id="section-2">
+                <button type="button">Start New Game</button>
+            </section>
+            <section id="store-win">
+                <h2></h2>
+                <p></p>
+            </section>
+            <section id="main-game">
+            </section>
+        </main>
+            
+        
+    </body>
+</html>
